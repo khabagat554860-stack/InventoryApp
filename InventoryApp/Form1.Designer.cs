@@ -35,9 +35,9 @@
             // dataGridView1
             // 
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Location = new Point(593, 87);
+            dataGridView1.Location = new Point(607, 90);
             dataGridView1.Name = "dataGridView1";
-            dataGridView1.Size = new Size(627, 545);
+            dataGridView1.Size = new Size(591, 529);
             dataGridView1.TabIndex = 0;
             // 
             // Form1

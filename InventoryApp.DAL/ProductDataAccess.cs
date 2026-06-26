@@ -19,7 +19,7 @@ namespace InventoryApp.DAL
             using (var connection = new SqlConnection(_connectionString))
             {
 
-                var query = "Select * from Products";
+                var query = "Select * from Product";
                 var command = new SqlCommand(query, connection);
 
                 connection.Open();
