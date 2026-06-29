@@ -16,6 +16,16 @@ namespace InventoryApp.Services
         {
             productDataAccess = new ProductDataAccess();
         }
-        public List<Product> GetAll() => productDataAccess.GetAllProducts();
+        //R - READ (CRUD)
+        public List<Product> GetAll(string filter = "") => 
+                productDataAccess.GetAllProducts(filter);
+        public void AddProduct(Product product) => 
+                productDataAccess.AddProduct(product);
+
+        public void UpdateProduct(Product product) => 
+                productDataAccess.UpdateProduct(product);
+
+        public void DeleteProduct(int productId) => 
+                productDataAccess.DeleteProduct(productId);
     }
 }
